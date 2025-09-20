@@ -1,0 +1,8 @@
+# Use pipreqs to obtain the required libraries
+# python -m pip install pipreqs
+# python -m pipreqs.pipreqs [location/project]
+
+fastmcp
+
+# From sub_filegen
+python-docx
