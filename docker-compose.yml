@@ -1,11 +1,8 @@
-version: "3.9"
 services:
-
-  flask:
-    #restart: always
-    build: ./flask_data
+  mcp-server:
+    build:
+      context: ./flask_data
     ports:
       - "5000:5000"
     volumes:
       - ./flask_data:/flask_working_dir
-
